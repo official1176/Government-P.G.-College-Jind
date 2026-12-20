@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbfaf6">
+    <meta name="description" content="Government P.G. College, Jind — admissions, academics, campus life, and student helpdesk information.">
+    <title>Government P.G. College, Jind | College Brain Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/college.css') }}">
+    <script src="{{ url_for('static', filename='js/college.js') }}" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="utility-bar">
+      <div class="page-shell utility-inner">
+        <span>Government of Haryana <span class="utility-separator">/</span> Higher Education</span>
+        <div class="utility-links">
+          <a href="tel:+911681249580">Call: 01681-249580</a>
+          <a href="mailto:gc_jind@yahoo.co.in">Email the college</a>
+          <a href="http://govtcollegejind.ac.in/" target="_blank" rel="noopener noreferrer">Official website <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="page-shell header-inner">
+        <a class="college-brand" href="#home" aria-label="Government P.G. College, Jind home">
+          <img src="{{ url_for('static', filename='images/college-logo.png') }}" alt="Government College Jind crest" width="66" height="62">
+          <span class="brand-text"><strong>Government P.G. College, Jind</strong><small>Government of Haryana <span aria-hidden="true">·</span> Higher Education</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#about">About</a>
+          <a href="#helpdesk">Helpdesk</a>
+          <a href="#chat">Ask a question</a>
+          <a class="nav-contact" href="#contact">Contact us <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-carousel" id="home" aria-label="College highlights" aria-roledescription="carousel">
+        <div class="slides" id="slides" aria-live="off">
+          <article class="hero-slide is-active" data-slide="0" aria-label="1 of 4" aria-hidden="false">
+            <img class="slide-image" src="static/images/college-gate.png" alt="Main entrance of Government College, Jind">
+            <div class="slide-shade"></div>
+            <div class="page-shell slide-content">
+              <p class="slide-kicker"><span></span> GOVERNMENT P.G. COLLEGE · JIND</p>
+              <h1>A place to learn.<br><em>A future to shape.</em></h1>
+              <p>Discover your next step at Government P.G. College, Jind. Our helpdesk can guide you to the right college office.</p>
+              <div class="slide-actions"><a class="button button-white" href="#helpdesk">Explore student help <span aria-hidden="true">→</span></a><a class="button button-glass" href="#about">About the college</a></div>
+            </div>
+          </article>
+          <article class="hero-slide" data-slide="1" aria-label="2 of 4" aria-hidden="true" inert>
+            <img class="slide-image" src="static/images/college-event.png" alt="Students gathered for a college campus event">
+            <div class="slide-shade"></div>
+            <div class="page-shell slide-content">
+              <p class="slide-kicker"><span></span> CAMPUS LIFE</p>
+              <h2>Learning grows<br><em>through community.</em></h2>
+              <p>Find information about college activities, student support, and getting involved on campus.</p>
+              <div class="slide-actions"><a class="button button-white" href="#helpdesk" data-help-topic="Campus facilities & student life">Ask about campus life <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+          <article class="hero-slide" data-slide="2" aria-label="3 of 4" aria-hidden="true" inert>
+            <img class="slide-image" src="static/images/college-sports.png" alt="Students taking part in a sports activity on campus">
+            <div class="slide-shade"></div>
+            <div class="page-shell slide-content">
+              <p class="slide-kicker"><span></span> BEYOND THE CLASSROOM</p>
+              <h2>Make room for<br><em>every kind of growth.</em></h2>
+              <p>Ask the college office about sports, activities, facilities, and student opportunities.</p>
+              <div class="slide-actions"><a class="button button-white" href="#helpdesk" data-help-topic="Campus facilities & student life">Find student support <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+          <article class="hero-slide" data-slide="3" aria-label="4 of 4" aria-hidden="true" inert>
+            <img class="slide-image slide-portrait" src="static/images/college-principal.png" alt="College office staff member seated at a desk">
+            <div class="slide-shade"></div>
+            <div class="page-shell slide-content">
+              <p class="slide-kicker"><span></span> HERE TO HELP</p>
+              <h2>Clear guidance<br><em>for your next step.</em></h2>
+              <p>Connect with the right helpdesk for admissions, examinations, scholarships, or documents.</p>
+              <div class="slide-actions"><a class="button button-white" href="#contact">Contact the college <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="page-shell carousel-footer">
+          <div class="carousel-caption"><span class="caption-line"></span><span id="slide-caption">College entrance · Government P.G. College, Jind</span></div>
+          <div class="carousel-controls" aria-label="Banner controls">
+            <button class="carousel-arrow" type="button" data-carousel="previous" aria-label="Previous banner">←</button>
+            <div class="carousel-dots" role="group" aria-label="Choose a banner">
+              <button type="button" class="carousel-dot is-active" data-slide-to="0" aria-label="Show banner 1" aria-current="true"></button>
+              <button type="button" class="carousel-dot" data-slide-to="1" aria-label="Show banner 2" aria-current="false"></button>
+              <button type="button" class="carousel-dot" data-slide-to="2" aria-label="Show banner 3" aria-current="false"></button>
+              <button type="button" class="carousel-dot" data-slide-to="3" aria-label="Show banner 4" aria-current="false"></button>
+            </div>
+            <button class="carousel-arrow" type="button" data-carousel="next" aria-label="Next banner">→</button>
+            <button class="carousel-pause" id="carousel-pause" type="button" aria-label="Pause banner rotation" title="Pause banner rotation">Ⅱ</button>
+          </div>
+        </div>
+      </section>
+
+<section class="college-dashboard page-shell" id="dashboard" aria-labelledby="dashboard-title">
+  <div class="dashboard-heading">
+    <div class="dashboard-heading-copy">
+      <p class="dashboard-overline"><span class="dashboard-live"></span> CAMPUS DASHBOARD <span aria-hidden="true">/</span> JIND</p>
+      <h2 id="dashboard-title">Your college, <em>in focus.</em></h2>
+      <p>A clear starting point for your next step at Government P.G. College, Jind.</p>
+    </div>
+    <div class="dashboard-signal"><span class="dashboard-brain-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 7c-4-5-12-2-12 4-6 1-8 9-3 13-4 5-1 12 5 13 1 6 8 8 12 4V7Z"/><path d="M24 7c4-5 12-2 12 4 6 1 8 9 3 13 4 5 1 12-5 13-1 6-8 8-12 4M24 8v33M14 15l6 4m14-4-6 4M12 26l7-1m17 1-7-1M17 35l5-5m9 5-5-5"/><circle class="brain-node" cx="14" cy="15" r="1.8"/><circle class="brain-node" cx="34" cy="15" r="1.8"/><circle class="brain-node" cx="12" cy="26" r="1.8"/><circle class="brain-node" cx="36" cy="26" r="1.8"/></svg></span><span><b>COLLEGE BRAIN</b><small>Student helpdesk</small></span><span class="signal-chevron" aria-hidden="true">↗</span></div>
+  </div>
+  <div class="dashboard-grid">
+    <article class="dashboard-card">
+      <div class="dashboard-card-top"><span>01 / INSTITUTION</span><span class="dashboard-mini-icon">✳</span></div>
+      <strong>1960</strong><p>Established</p><div class="dashboard-spark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </article>
+    <article class="dashboard-card">
+      <div class="dashboard-card-top"><span>02 / ACADEMICS</span><span class="dashboard-mini-icon">⌘</span></div>
+      <strong>CRSU</strong><p>Affiliated university</p><small>Chaudhary Ranbir Singh University</small>
+    </article>
+    <article class="dashboard-card">
+      <div class="dashboard-card-top"><span>03 / LOCATION</span><span class="dashboard-mini-icon">⌖</span></div>
+      <strong>Jind</strong><p>Gohana Road · Haryana</p><small>PIN 126102</small>
+    </article>
+    <a class="dashboard-card dashboard-brain-card" href="#chat" aria-label="Ask College Brain a question">
+      <div class="dashboard-card-top"><span>04 / STUDENT SUPPORT</span><span class="dashboard-online"><i></i> READY</span></div>
+      <span class="dashboard-brain-large"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 7c-4-5-12-2-12 4-6 1-8 9-3 13-4 5-1 12 5 13 1 6 8 8 12 4V7Z"/><path d="M24 7c4-5 12-2 12 4 6 1 8 9 3 13 4 5 1 12-5 13-1 6-8 8-12 4M24 8v33M14 15l6 4m14-4-6 4M12 26l7-1m17 1-7-1M17 35l5-5m9 5-5-5"/><circle class="brain-node" cx="14" cy="15" r="1.8"/><circle class="brain-node" cx="34" cy="15" r="1.8"/><circle class="brain-node" cx="12" cy="26" r="1.8"/><circle class="brain-node" cx="36" cy="26" r="1.8"/></svg></span>
+      <strong>Ask College Brain</strong><p>Admissions · courses · fees · exams</p><span class="dashboard-brain-link">Start a conversation <b aria-hidden="true">→</b></span>
+    </a>
+  </div>
+  <div class="dashboard-bottom"><span><i></i> College helpdesk online</span><span class="dashboard-divider"></span><span>Confirmed college details · session-specific guidance</span><a href="#helpdesk">Explore helpdesks <b aria-hidden="true">↗</b></a></div>
+</section>
+
+      <section class="intro-section page-shell section-pad" id="about" aria-labelledby="about-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span></span> WELCOME TO JIND</p>
+          <h2 id="about-title">Education with<br><em>purpose and possibility.</em></h2>
+          <p>Government P.G. College, Jind is a co-educational government college serving students in the Jind community. Explore the site, then use the helpdesk to find the right office for your question.</p>
+          <a class="text-link" href="http://govtcollegejind.ac.in/" target="_blank" rel="noopener noreferrer">Visit the official college website <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="college-facts" aria-label="College facts">
+          <div class="fact-card"><span class="fact-number">1960</span><span class="fact-label">Established</span></div>
+          <div class="fact-card"><span class="fact-number">Co-ed</span><span class="fact-label">Urban college</span></div>
+          <div class="fact-card fact-wide"><span class="fact-icon" aria-hidden="true">✳</span><span><strong>Affiliated with</strong><small>Chaudhary Ranbir Singh University, Jind</small></span></div>
+          <p class="fact-source">College profile details: <a href="https://highereduhry.ac.in/forms/WebPages/Colleges" target="_blank" rel="noopener noreferrer">Haryana Directorate of Higher Education ↗</a>.</p>
+        </div>
+      </section>
+
+      <section class="helpdesk-section section-pad" id="helpdesk" aria-labelledby="helpdesk-title">
+        <div class="page-shell">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span></span> STUDENT SUPPORT</p><h2 id="helpdesk-title">How can we <em>help you?</em></h2></div>
+            <p>Choose a helpdesk topic to see a quick answer or find the correct college contact.</p>
+          </div>
+          <div class="helpdesk-grid">
+            <button class="help-card" type="button" data-help-topic="Admissions & registration"><span class="help-icon icon-blue" aria-hidden="true">01</span><span class="help-card-title">Admissions &amp; registration</span><span class="help-card-copy">Application steps, eligibility, and admission dates</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Courses & departments"><span class="help-icon icon-green" aria-hidden="true">02</span><span class="help-card-title">Courses &amp; departments</span><span class="help-card-copy">Programme, subject, and department enquiries</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Fees & scholarships"><span class="help-icon icon-gold" aria-hidden="true">03</span><span class="help-card-title">Fees &amp; scholarships</span><span class="help-card-copy">Fee schedules, scholarships, and student schemes</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Examinations & results"><span class="help-icon icon-lilac" aria-hidden="true">04</span><span class="help-card-title">Exams &amp; results</span><span class="help-card-copy">Examination forms, dates, results, and rechecking</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Certificates & documents"><span class="help-icon icon-coral" aria-hidden="true">05</span><span class="help-card-title">Certificates &amp; documents</span><span class="help-card-copy">Transcripts, migration, character, and other certificates</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Faculty & departments"><span class="help-icon icon-blue" aria-hidden="true">06</span><span class="help-card-title">Faculty &amp; departments</span><span class="help-card-copy">Faculty contacts, office hours, and academic guidance</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card" type="button" data-help-topic="Campus facilities & student life"><span class="help-icon icon-green" aria-hidden="true">07</span><span class="help-card-title">Campus &amp; student life</span><span class="help-card-copy">Library, facilities, activities, sports, and campus visits</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+            <button class="help-card help-card-contact" type="button" data-help-topic="Contact the college office"><span class="help-icon icon-ink" aria-hidden="true">08</span><span class="help-card-title">Contact the college office</span><span class="help-card-copy">Get the official phone number, email, and address</span><span class="help-arrow" aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-section section-pad" id="chat" aria-labelledby="chat-title">
+        <div class="page-shell chat-layout">
+          <div class="chat-intro">
+            <p class="eyebrow"><span></span> COLLEGE BRAIN · STUDENT AI</p>
+            <h2 id="chat-title">Your campus<br><em>has answers.</em></h2>
+            <p>Ask naturally about college life. Answers use confirmed information; check session-specific dates and fees with the college.</p>
+            <div class="chat-quick-links"><span>Admissions</span><span>Exams</span><span>Scholarships</span><span>Certificates</span></div>
+          </div>
+          <section class="chat-card" aria-label="Government College Jind helpdesk assistant">
+            <div class="chat-header">
+              <span class="chat-logo"><img src="{{ url_for('static', filename='images/college-logo.png') }}" alt="" width="36" height="36"></span>
+              <span class="chat-brain-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 7c-4-5-12-2-12 4-6 1-8 9-3 13-4 5-1 12 5 13 1 6 8 8 12 4V7Z"/><path d="M24 7c4-5 12-2 12 4 6 1 8 9 3 13 4 5 1 12-5 13-1 6-8 8-12 4M24 8v33M14 15l6 4m14-4-6 4M12 26l7-1m17 1-7-1M17 35l5-5m9 5-5-5"/><circle class="brain-node" cx="14" cy="15" r="1.8"/><circle class="brain-node" cx="34" cy="15" r="1.8"/><circle class="brain-node" cx="12" cy="26" r="1.8"/><circle class="brain-node" cx="36" cy="26" r="1.8"/></svg></span>
+              <span class="chat-person"><strong>College Brain</strong><small id="chat-status" data-mode="knowledge">Verified college knowledge</small></span>
+              <button class="chat-reset" id="chat-reset" type="button" aria-label="Start a new conversation" title="Start a new conversation">↻</button>
+            </div>
+            <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Helpdesk conversation">
+              <div class="message-row assistant-row"><span class="message-avatar" aria-hidden="true">GC</span><div class="message-stack"><span class="message-sender">College Helpdesk <span>· welcome</span></span><div class="message-bubble assistant-bubble">Namaste! I’m College Brain, your Government P.G. College, Jind assistant. Ask a natural question about admissions, courses, fees, exams, documents, faculty or student services.</div></div></div>
+            </div>
+            <div class="suggestions" id="suggestions" aria-label="Popular helpdesk questions">
+              <button type="button" class="suggestion-chip">How do I apply for admission?</button>
+              <button type="button" class="suggestion-chip">How can I contact the college?</button>
+              <button type="button" class="suggestion-chip">Where do I ask about exams?</button>
+            </div>
+            <form class="chat-form" id="chat-form">
+              <label class="sr-only" for="chat-input">Type your college enquiry</label>
+              <input id="chat-input" name="message" maxlength="500" autocomplete="off" placeholder="Type your question..." required>
+              <button class="send-button" type="submit" aria-label="Send question"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m21 3-7.2 18-3.8-7L3 10.2 21 3Zm0 0L10 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </form>
+            <p class="chat-note">Grounded college guidance · confirm current dates, fees, and eligibility with the college.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="page-shell contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow"><span></span> CONTACT &amp; DIRECTIONS</p>
+            <h2 id="contact-title">Talk to the<br><em>college office.</em></h2>
+            <p>For the latest admission notices, examination schedules, and fee information, use the official college contacts.</p>
+            <div class="contact-cards">
+              <a class="contact-card" href="tel:+911681249580"><span class="contact-card-icon" aria-hidden="true">☎</span><span><small>PHONE</small><strong>01681-249580</strong></span><span class="contact-card-arrow" aria-hidden="true">↗</span></a>
+              <a class="contact-card" href="mailto:gc_jind@yahoo.co.in"><span class="contact-card-icon" aria-hidden="true">✉</span><span><small>EMAIL</small><strong>gc_jind@yahoo.co.in</strong></span><span class="contact-card-arrow" aria-hidden="true">↗</span></a>
+              <a class="contact-card" href="https://maps.google.com/?q=Government+PG+College+Gohana+Road+Jind+Haryana+126102" target="_blank" rel="noopener noreferrer"><span class="contact-card-icon" aria-hidden="true">⌖</span><span><small>ADDRESS</small><strong>Gohana Road, Housing Board Colony, Shiv Colony, Jind, Haryana 126102</strong></span><span class="contact-card-arrow" aria-hidden="true">↗</span></a>
+            </div>
+            <p class="contact-source">Phone, email, and location: <a href="https://jind.gov.in/public-utility/govt-pg-college/" target="_blank" rel="noopener noreferrer">Jind district administration ↗</a>.</p>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-heading"><span class="form-kicker">STUDENT ENQUIRY</span><h3>What do you need help with?</h3><p>This demo validates your request. It is not forwarded to the college or stored.</p></div>
+            <div class="field"><label for="contact-topic">Helpdesk type</label><select id="contact-topic" name="topic" required><option value="">Choose a helpdesk</option><option>Admissions &amp; registration</option><option>Courses &amp; departments</option><option>Fees &amp; scholarships</option><option>Examinations &amp; results</option><option>Certificates &amp; documents</option><option>Faculty &amp; departments</option><option>Campus facilities &amp; student life</option><option>General enquiry</option></select><span class="field-error" id="topic-error"></span></div>
+            <div class="form-row"><div class="field"><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" maxlength="80" placeholder="Your name" required><span class="field-error" id="name-error"></span></div><div class="field"><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required><span class="field-error" id="email-error"></span></div></div>
+            <div class="field"><label for="contact-message">Your question</label><textarea id="contact-message" name="message" rows="3" maxlength="400" placeholder="Tell us what you need help with..." required></textarea><span class="field-error" id="message-error"></span></div>
+            <div class="form-actions"><span class="privacy-note">Not forwarded or stored.</span><button class="button button-primary form-submit" type="submit">Check enquiry <span aria-hidden="true">→</span></button></div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner"><a class="footer-brand" href="#home"><img src="{{ url_for('static', filename='images/college-logo.png') }}" alt="" width="42" height="40"><span>Government P.G. College, Jind</span></a><p>Knowledge, opportunity, and student support.</p><div class="footer-links"><a href="tel:+911681249580">01681-249580</a><a href="mailto:gc_jind@yahoo.co.in">Email</a><a href="#home">Back to top ↑</a></div></div>
+      <div class="developer-credit">Developed By <span class="credit-heart" aria-label="love">💗</span> <strong>Vansh Attri</strong></div>
+    </footer>
+  </body>
+</html>
